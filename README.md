@@ -19,6 +19,22 @@ Most of my work is in private company repos, so it doesn't show here.
 
 B.Tech in Information Technology, Maharaja Agrasen Institute of Technology, Delhi (2025)
 
+### My motto
+
+```python
+while (life.gives_you_a_chance):
+    try_your_best()
+
+    if success:
+        break
+    else:
+        learn()
+        try_again()
+
+# Better to fail after giving your best
+# than regret never trying.
+```
+
 ### Reach me
 
 [LinkedIn](https://www.linkedin.com/in/jitenderchauhan2020/) · [LeetCode](https://leetcode.com/u/jitenderchauhan2020/)
