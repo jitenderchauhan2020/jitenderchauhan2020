@@ -1,12 +1,24 @@
-- 👋 Hi, I’m @jitenderchauhan2020
-- 👀 I’m Enthusiast in Software Engineering
-- 🌱 I’m currently learning Full stack Developer
-- 💞️ I’m looking to collaborate on software  Enginnering
-- 📫 Reach me through Linked in https://www.linkedin.com/in/jitenderchauhan2020/
-- 😄 Pronouns: Jitender kumar chauhan
-- ⚡ Fun fact: "Debugging the Future, One 'Bug' at a Time!"
+# Hi, I'm Jitender Kumar 👋
 
-<!---
-jitenderchauhan2020/jitenderchauhan2020 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Software Engineer at **Flyntrix Labs** · Delhi, India
+
+I build and run a live-streaming product end to end: the Kotlin Multiplatform mobile app, Go and Firebase/GCP backend services, multi-stage CI/CD on Azure DevOps, and a self-hosted streaming server cluster. I also use AI coding agents (Claude Code) every day, with specs, review gates and staged releases.
+
+Most of my work is in private company repos, so it doesn't show here.
+
+### What I work with
+
+- **Languages:** Kotlin, Java, Go, Python, SQL, C++
+- **Mobile:** Kotlin Multiplatform, Compose Multiplatform, Android, Jetpack Compose
+- **Backend & cloud:** Firebase (Firestore, Realtime Database), GCP (Cloud Run, Eventarc), Azure, Microsoft 365 (Microsoft Graph), LiveKit, OneSignal, REST APIs
+- **DevOps:** Azure DevOps (multi-stage YAML pipelines), Cloudflare, Linux (Ubuntu, systemd), Valkey/Redis, Git
+- **AI-assisted development:** Claude Code (context repos, skills, hooks), Claude Agent SDK, MCP
+- **Web:** React
+
+### Education
+
+B.Tech in Information Technology, Maharaja Agrasen Institute of Technology, Delhi (2025)
+
+### Reach me
+
+[LinkedIn](https://www.linkedin.com/in/jitenderchauhan2020/) · [LeetCode](https://leetcode.com/u/jitenderchauhan2020/)
